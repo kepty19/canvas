@@ -78,7 +78,7 @@
     submitBtn.textContent = "送信しています";
 
     var payload = {
-      _subject: "Kepty Proへのお申し込み（" + plan + "）",
+      _subject: "Kepty Canvasへのお申し込み（" + plan + "）",
       _template: "table",
       _captcha: "false",
       _replyto: email,
