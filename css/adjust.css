@@ -18,13 +18,16 @@ h1 {
   }
 }
 
+br.sp { display: none; }
+
 h1 .ln,
 .hero-message p span {
   display: block;
   white-space: nowrap;
 }
 
-.hero-message {
+.hero-message,
+h1 {
   word-break: keep-all;
   line-break: strict;
 }
@@ -41,6 +44,19 @@ h1 .ln,
 }
 
 @media (max-width: 859px) {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  br.sp { display: inline; }
+
+  h1 .ln,
+  .hero-message p span {
+    white-space: normal;
+    max-width: 100%;
+  }
+
   .hero-message p {
     font-size: 1.02rem;
     max-width: none;
