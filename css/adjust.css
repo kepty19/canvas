@@ -18,6 +18,11 @@ h1 {
   }
 }
 
+.hero-message {
+  word-break: keep-all;
+  line-break: strict;
+}
+
 .hero-message p {
   margin: 0 0 1.75em;
   line-height: 1.75;
