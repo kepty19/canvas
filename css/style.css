@@ -486,14 +486,11 @@ h2 {
 }
 
 .size-price {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 8px;
-  margin: 14px 0 0;
-  padding-top: 12px;
-  border-top: 1px solid var(--line);
-  line-height: 1.2;
+  display: block;
+  margin: 8px 0 12px;
+  padding: 0;
+  border: 0;
+  line-height: 1;
 }
 
 .size-price-label {
