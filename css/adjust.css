@@ -5,8 +5,7 @@
   }
 }
 
-h1,
-#thought h2 {
+h1 {
   font-size: clamp(1.5rem, 2.5vw, 2.15rem);
   letter-spacing: 0.01em;
   line-height: 1.45;
@@ -14,22 +13,34 @@ h1,
 }
 
 @media (max-width: 859px) {
-  h1,
-  #thought h2 {
+  h1 {
     font-size: min(1.5rem, calc((100vw - (var(--gutter) * 2) - 8px) / 21));
     letter-spacing: 0;
     white-space: nowrap;
     word-break: keep-all;
     line-break: strict;
   }
+}
 
-  .hero-message p,
-  #thought .essay p {
-    font-size: 0.94rem;
-  }
+.hero-message p {
+  margin: 0 0 1.75em;
+  line-height: 1.75;
+  max-width: 42rem;
+}
 
-  #thought .essay h3 {
-    font-size: min(1.28rem, calc((100vw - (var(--gutter) * 2) - 8px) / 24));
+.hero-message p span {
+  display: block;
+}
+
+.hero-lead {
+  margin-top: 0;
+  text-wrap: wrap;
+}
+
+@media (max-width: 859px) {
+  .hero-message p {
+    font-size: min(1.02rem, calc((100vw - (var(--gutter) * 2) - 8px) / 27.5));
+    max-width: none;
   }
 }
 
