@@ -10,6 +10,9 @@ h1 {
   letter-spacing: 0.01em;
   line-height: 1.45;
   max-width: 100%;
+  word-break: normal;
+  line-break: auto;
+  overflow-wrap: anywhere;
 }
 
 @media (max-width: 859px) {
@@ -18,18 +21,17 @@ h1 {
   }
 }
 
-br.sp { display: none; }
-
 h1 .ln,
 .hero-message p span {
   display: block;
-  white-space: nowrap;
+  max-width: 100%;
+  white-space: normal;
 }
 
-.hero-message,
-h1 {
-  word-break: keep-all;
-  line-break: strict;
+.hero-message {
+  word-break: normal;
+  line-break: auto;
+  overflow-wrap: anywhere;
 }
 
 .hero-message p {
@@ -44,22 +46,8 @@ h1 {
 }
 
 @media (max-width: 859px) {
-  html,
-  body {
-    overflow-x: clip;
-  }
-
-  br.sp { display: inline; }
-
-  h1 .ln,
-  .hero-message p span {
-    white-space: normal;
-    max-width: 100%;
-  }
-
   .hero-message p {
     font-size: 1.02rem;
-    max-width: none;
   }
 }
 
@@ -67,6 +55,10 @@ h1 {
   .paint {
     background-size: 100% 0.82em;
     background-position: 0 0.38em;
+  }
+
+  .hero-message p span {
+    display: block;
   }
 }
 
