@@ -455,7 +455,20 @@ h2 {
   gap: 40px 22px;
 }
 
-.size-board figure { margin: 0; }
+.size-board li { display: flex; }
+
+.size-board figure {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 0;
+}
+
+.size-board figcaption {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
 
 .size-board img {
   width: 100%;
@@ -487,9 +500,9 @@ h2 {
 
 .size-price {
   display: block;
-  margin: 8px 0 12px;
-  padding: 0;
-  border: 0;
+  margin: auto 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
   line-height: 1;
 }
 
