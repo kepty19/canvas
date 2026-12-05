@@ -16,6 +16,8 @@ h1,
 @media (max-width: 859px) {
   h1,
   #thought h2 {
+    font-size: min(1.5rem, calc((100vw - (var(--gutter) * 2) - 8px) / 21));
+    letter-spacing: 0;
     white-space: nowrap;
     word-break: keep-all;
     line-break: strict;
@@ -25,12 +27,9 @@ h1,
   #thought .essay p {
     font-size: 0.94rem;
   }
-}
 
-@media (min-width: 860px) {
-  h1 br.sp-br,
-  #thought h2 br.sp-br {
-    display: none;
+  #thought .essay h3 {
+    font-size: min(1.28rem, calc((100vw - (var(--gutter) * 2) - 8px) / 24));
   }
 }
 
