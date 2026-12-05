@@ -5,20 +5,18 @@
   }
 }
 
-@media (max-width: 640px) {
-  h1 {
-    font-size: 1.22rem;
-    letter-spacing: 0;
-  }
+h1,
+#thought h2 {
+  font-size: min(2.05rem, max(1.45rem, 2.4vw), calc((100vw - (var(--gutter) * 2) - 4px) / 21));
+  letter-spacing: 0;
+  white-space: nowrap;
+}
 
+@media (max-width: 640px) {
   .paint {
     background-size: 100% 0.82em;
     background-position: 0 0.38em;
   }
-}
-
-@media (min-width: 641px) {
-  h1 br.sp-br { display: none; }
 }
 
 @media (max-width: 1079px) {
