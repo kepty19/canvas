@@ -17,13 +17,24 @@ h1,
 }
 
 @media (max-width: 859px) {
-  .hero-message p,
-  #thought .essay p {
-    font-size: 0.94rem;
+  h1,
+  #thought h2 {
+    font-size: calc((100vw - (var(--gutter) * 2) - 2px) / 21);
+    letter-spacing: 0;
+    white-space: nowrap;
+    word-break: keep-all;
+    line-break: strict;
+    text-wrap: wrap;
   }
 
+  .hero-message p,
+  #thought .essay p {
+    font-size: min(0.94rem, calc((100vw - (var(--gutter) * 2) - 2px) / 26));
+  }
+
+  #thought .essay h3,
   #thought .pull {
-    font-size: 1.02rem;
+    font-size: min(1.12rem, calc((100vw - (var(--gutter) * 2) - 2px) / 24));
   }
 }
 
