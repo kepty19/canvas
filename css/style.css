@@ -317,8 +317,6 @@ h2 {
   font-weight: 500;
 }
 
-.works { padding: 72px 0 20px; }
-
 .plans { display: grid; gap: 48px; margin-top: 36px; }
 
 .plan-kicker {
@@ -446,7 +444,7 @@ h2 {
   line-height: 1.6;
 }
 
-.price-block { padding: 12px 0 72px; }
+.price-block { padding: 72px 0; }
 
 .size-board {
   list-style: none;
@@ -489,13 +487,13 @@ h2 {
 
 .size-price {
   display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 10px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
   margin: 14px 0 0;
   padding-top: 12px;
   border-top: 1px solid var(--line);
-  line-height: 1;
+  line-height: 1.2;
 }
 
 .size-price-label {
@@ -1216,7 +1214,6 @@ caption,
 
 .sheet > .wrap > h2::before,
 .essay h2::before,
-.works h2::before,
 .price-block h2::before,
 .order h2::before,
 .standard-grid h2::before {
@@ -1244,7 +1241,6 @@ caption,
 }
 
 
-.works h2::before,
 .order h2::before,
 .price-block h2::before,
 .standard-grid h2::before,
