@@ -11,30 +11,26 @@ h1,
   letter-spacing: 0.01em;
   line-height: 1.45;
   max-width: 100%;
-  word-break: normal;
-  line-break: loose;
-  text-wrap: balance;
 }
 
 @media (max-width: 859px) {
   h1,
   #thought h2 {
-    font-size: calc((100vw - (var(--gutter) * 2) - 2px) / 21);
-    letter-spacing: 0;
     white-space: nowrap;
     word-break: keep-all;
     line-break: strict;
-    text-wrap: wrap;
   }
 
   .hero-message p,
   #thought .essay p {
-    font-size: min(0.94rem, calc((100vw - (var(--gutter) * 2) - 2px) / 26));
+    font-size: 0.94rem;
   }
+}
 
-  #thought .essay h3,
-  #thought .pull {
-    font-size: min(1.12rem, calc((100vw - (var(--gutter) * 2) - 2px) / 24));
+@media (min-width: 860px) {
+  h1 br.sp-br,
+  #thought h2 br.sp-br {
+    display: none;
   }
 }
 
