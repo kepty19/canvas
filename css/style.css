@@ -1075,8 +1075,7 @@ textarea:focus { border-bottom-width: 2px; }
   .ages h3 { margin: 0; }
 
   .plans {
-    grid-template-columns: 1fr 1fr;
-    gap: 64px;
+    grid-template-columns: minmax(0, 32rem);
     align-items: start;
   }
 

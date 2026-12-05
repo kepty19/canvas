@@ -49,14 +49,12 @@
     var name = valueOf("お名前");
     var email = valueOf("email");
     var tel = valueOf("電話番号");
-    var plan = valueOf("希望商品");
     var size = valueOf("サイズ");
     var errors = [];
 
     invalidate("お名前", !name);
     invalidate("email", !email || !validEmail(email));
     invalidate("電話番号", !tel || !validPhone(tel));
-    invalidate("希望商品", !plan);
     invalidate("サイズ", !size);
 
     if (!name) errors.push("お名前を書いてください。");
@@ -64,7 +62,6 @@
     else if (!validEmail(email)) errors.push("メールアドレスの形を確認してください。");
     if (!tel) errors.push("電話番号を書いてください。");
     else if (!validPhone(tel)) errors.push("電話番号の形を確認してください。");
-    if (!plan) errors.push("希望商品を選んでください。");
     if (!size) errors.push("サイズを選んでください。");
 
     if (errors.length) {
@@ -78,7 +75,7 @@
     submitBtn.textContent = "送信しています";
 
     var payload = {
-      _subject: "Kepty Canvasへのお申し込み（" + plan + "）",
+      _subject: "Kepty Canvasへのお申し込み（" + size + "）",
       _template: "table",
       _captcha: "false",
       _replyto: email,
@@ -86,7 +83,7 @@
       お名前: name,
       メールアドレス: email,
       電話番号: tel,
-      希望商品: plan,
+      希望商品: "キャンバス",
       サイズ: size,
       相談内容: valueOf("相談内容") || "（なし）"
     };
